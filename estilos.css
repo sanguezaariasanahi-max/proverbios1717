@@ -1,0 +1,150 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f5f5f5;
+color:#333;
+}
+
+/* HEADER */
+
+header{
+background:linear-gradient(135deg,#ff6ec4,#7873f5);
+color:white;
+text-align:center;
+padding:60px 20px;
+}
+
+header h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+/* MENU */
+
+nav{
+display:flex;
+justify-content:center;
+gap:30px;
+background:#222;
+padding:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff6ec4;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:80px 20px;
+background:url("imagenuno.jpeg") center/cover;
+color:white;
+}
+
+.hero h2{
+font-size:35px;
+margin-bottom:15px;
+}
+
+/* SOBRE */
+
+.sobre{
+padding:60px 20px;
+text-align:center;
+}
+
+.contenido{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.contenido img{
+width:350px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.contenido p{
+max-width:400px;
+font-size:18px;
+}
+
+/* GALERIA */
+
+.galeria{
+padding:60px 20px;
+text-align:center;
+background:rgb(83, 141, 119);
+}
+
+.imagenes{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:30px;
+}
+
+.imagenes img{
+width:100%;
+border-radius:12px;
+transition:0.4s;
+}
+
+.imagenes img:hover{
+transform:scale(1.05);
+}
+
+/* CONTACTO */
+
+.contacto{
+padding:60px 20px;
+text-align:center;
+background:linear-gradient(135deg,#7873f5,#ff6ec4);
+color:white;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#111;
+color:white;
+}
+
+/* RESPONSIVE */
+
+@media (max-width:768px){
+
+header h1{
+font-size:28px;
+}
+
+.hero h2{
+font-size:25px;
+}
+
+nav{
+flex-direction:column;
+gap:10px;
+}
+
+}
+
